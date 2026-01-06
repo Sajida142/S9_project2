@@ -1,23 +1,21 @@
 import { useState } from "react";
-import "../styles/login.css";
+import "../styles/common.css";
 
 function Login() {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
 
-  const handleLogin = (e) => {
-    e.preventDefault();
-
-    if (username === "admin" && password === "admin") {
-      alert("login successful ");
-    } else {
-      alert("invalid data ");
-    }
+  const handleLogin = () => {
+    alert(
+      username === "admin" && password === "admin"
+        ? "Login successful"
+        : "Invalid data"
+    );
   };
 
   return (
-    <div className="login-page">
-      <div className="login-card">
+    <div className="page">
+      <div className="card">
         <h2>Welcome</h2>
 
         <input

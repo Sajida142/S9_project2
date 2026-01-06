@@ -1,16 +1,16 @@
 import { useState } from "react";
-import "../styles/counter.css";
+import "../styles/common.css";
 
 function Counter() {
   const [count, setCount] = useState(0);
 
   return (
-    <div className="counter-page">
-      <div className="counter-card">
+    <div className="page">
+      <div className="card">
         <h2>Counter</h2>
         <h1>{count}</h1>
 
-        <div className="counter-buttons">
+        <div className="btn-group">
           <button onClick={() => setCount(count + 1)}>+</button>
           <button onClick={() => setCount(count - 1)}>-</button>
           <button className="reset" onClick={() => setCount(0)}>

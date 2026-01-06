@@ -1,0 +1,60 @@
+/* Layout */
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  width: 280px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 16px;
+  color: white;
+  background: url("../assets/bg1.jpg") center/cover no-repeat;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card h2 {
+  color: #022c22;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+.card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #022c22;
+  color: #ecfdf5;
+}
+
+/* Buttons */
+button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #10b981;
+  color: #022c22;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #34d399;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.reset {
+  background: #065f46;
+  color: white;
+}
