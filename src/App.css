@@ -1,0 +1,38 @@
+.split-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  background-image: url("./assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Top half - Login */
+.top-half {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* optional background */
+ 
+}
+
+/* Bottom half - Counter */
+.bottom-half {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* optional background */
+  
+}
+
+/* Small spacing polish (optional) */
+.top-half,
+.bottom-half {
+  padding: 20px;
+}
